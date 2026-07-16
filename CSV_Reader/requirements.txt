@@ -1,0 +1,3 @@
+# Uygulama yalnizca Python standart kutuphanesini kullanir (tkinter, csv).
+# Asagidaki paket sadece exe derlemek icin gereklidir:
+pyinstaller>=6.0
