@@ -7,11 +7,16 @@ CSV dosyalarını tablo halinde, anlaşılır ve düzenli biçimde görüntüley
 - **Otomatik algılama** — Dosya kodlaması (UTF-8, Windows-1254/Türkçe, Latin-1) ve ayraç (`,` `;` sekme `|`) otomatik tespit edilir
 - **🌙 Aydınlık / Karanlık tema** — Tek tıkla geçiş, tercih kalıcı olarak saklanır
 - **Sıralama** — Sütun başlığına tıklayarak artan/azalan sıralama (sayılar sayısal olarak sıralanır)
-- **🔍 Arama ve filtreleme** — Tüm sütunlarda veya seçili tek sütunda anlık arama
-- **Satır detayı** — Bir satıra çift tıklayınca alan–değer görünümü açılır
+- **🔍 Gelişmiş arama ve filtreleme** — Beş arama modu (İçerir, İle Başlar, İle Biter, Tam Eşleşme, **Regex**), büyük/küçük harf duyarlılığı (`Aa`) ve tüm sütunlarda veya seçili tek sütunda anlık arama
+- **✕ Aramayı sıfırla** — Arama metnini, sütunu, modu ve harf duyarlılığını tek tuşla temizler (`Esc`)
+- **✏️ Düzenleme (isteğe bağlı)** — Düzenleme modu açıkken hücreye çift tıklayıp değeri değiştirme
+- **➕ Satır ekleme / 🗑️ silme** — Yeni satır ekleme, seçili satır(lar)ı silme
+- **💾 Kaydet** — Değişiklikleri açık olan dosyaya geri yazma (`Ctrl+Shift+S`); kaydedilmemiş değişiklik varsa çıkışta uyarır
+- **Satır detayı** — Düzenleme modu kapalıyken bir satıra çift tıklayınca alan–değer görünümü açılır
 - **💾 Dışa aktarma** — Filtrelenmiş/sıralanmış görünümü Excel uyumlu CSV olarak kaydetme
 - **Son dosyalar** — En son açılan 8 dosyaya hızlı erişim
 - **Şerit görünüm** — Tek/çift satırlar farklı renkte, otomatik sütun genişliği
+- **❓ Kullanım Kılavuzu** — Uygulama içi, biçimlendirilmiş ve ayrıntılı kılavuz (`F1`)
 
 ## 🚀 Kurulum ve Çalıştırma
 
@@ -58,9 +63,14 @@ pyinstaller CSVReader.spec
 |---|---|
 | `Ctrl+O` | Dosya aç |
 | `Ctrl+F` | Arama kutusuna odaklan |
+| `Ctrl+E` | Düzenleme modunu aç/kapat |
+| `Ctrl+N` | Satır ekle |
+| `Del` | Seçili satır(lar)ı sil |
 | `Ctrl+T` | Temayı değiştir |
 | `Ctrl+S` | Görünümü dışa aktar |
-| `Esc` | Aramayı temizle |
+| `Ctrl+Shift+S` | Değişiklikleri dosyaya kaydet |
+| `Esc` | Aramayı sıfırla |
+| `F1` | Kullanım kılavuzunu aç |
 | `Ctrl+Q` | Çıkış |
 
 ## 📁 Proje Yapısı

@@ -13,10 +13,10 @@ Markdown (`.md`) uzantılı dosyaları görsel olarak okumanızı ve analiz etme
 * **Dizin:** `/md_reader`
 
 ### 2. CSV Reader
-Büyük boyutlu CSV dosyalarını hızlıca yükleyip filtreleyebileceğiniz, istatistiksel özetler çıkarabileceğiniz masaüstü aracı.
+CSV dosyalarını hızlıca yükleyip filtreleyebileceğiniz, sıralayıp dışa aktarabileceğiniz hafif masaüstü aracı. Yalnızca Python standart kütüphanesini kullanır, ek bağımlılık gerektirmez.
 
-* **Özellikler:** Pandas entegrasyonu, hızlı filtreleme, tablo görünümü.
-* **Dizin:** `/csv_reader`
+* **Özellikler:** Otomatik kodlama/ayraç algılama, hızlı arama ve filtreleme, sütuna göre sıralama, tablo görünümü, aydınlık/karanlık tema, CSV dışa aktarma.
+* **Dizin:** `/CSV_Reader`
 
 ---
 
@@ -43,11 +43,10 @@ source .venv/bin/activate
   ```bash
   cd md_reader
   pip install -r requirements.txt
-  python main.py
+  python md_viewer.py
   ```
-* **CSV Reader için:**
+* **CSV Reader için:** (ek bağımlılık gerekmez, Python 3.10+ yeterlidir)
   ```bash
-  cd csv_reader
-  pip install -r requirements.txt
+  cd CSV_Reader
   python main.py
   ```
